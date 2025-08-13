@@ -1,0 +1,27 @@
+{
+    "project_name": "Naiko Solar",
+
+    "amount": 1000,
+
+    "profile_images": 5,
+
+    "description": "The Best Solar in the Country",
+
+    "api_key": "your secret access token",
+
+    "folders": [
+        "1 background",
+        "2 Head",
+        "3 Logo",
+        "4 Website",
+        "5 Text"
+    ],
+
+    "ignore": [
+        ".DS_Store"
+    ],
+    
+    "rarity": {
+        
+    }
+}
